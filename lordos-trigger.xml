@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Config>
     <CustomTriggers>
+        <Trigger Active="True" Regex="^Test auto load ACT - dieser Trigger loest nie aus$" SoundData="Stand 15.12.2026 15:50" SoundType="0" CategoryRestrict="False" Category="     Test auto load ACT" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="True" Regex="Your attempt at completing ?(?&lt;quest&gt;.+) starts now! ?(?&lt;time&gt;.+) remaining!" SoundData="Quest, $1. $2" SoundType="3" CategoryRestrict="False" Category="   HUNT" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="True" Regex="(?&lt;player&gt;\w+) as no fighters kept their Rampant Aggression in check" SoundData="Watch hate $1" SoundType="3" CategoryRestrict="False" Category=" Bulwark" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="True" Regex="Intercepting (?&lt;name&gt;\w+)" SoundData="Intercept ${name}" SoundType="3" CategoryRestrict="False" Category=" Bulwark" Timer="False" TimerName="" Tabbed="False" />
