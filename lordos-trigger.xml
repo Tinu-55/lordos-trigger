@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Config>
     <CustomTriggers>
-        <Trigger Active="True" Regex="^Test auto load ACT - dieser Trigger loest nie aus$" SoundData="Stand 15.12.2026 22:20" SoundType="0" CategoryRestrict="False" Category="     Test auto load ACT" Timer="False" TimerName="" Tabbed="False" />
+        <Trigger Active="True" Regex="^Test auto load ACT - dieser Trigger loest nie aus$" SoundData="Stand 15.12.2026 22:25" SoundType="0" CategoryRestrict="False" Category="     Test auto load ACT" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="True" Regex="Your attempt at completing ?(?&lt;quest&gt;.+) starts now! ?(?&lt;time&gt;.+) remaining!" SoundData="Quest, $1. $2" SoundType="3" CategoryRestrict="False" Category="   HUNT" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="True" Regex="(?&lt;player&gt;\w+) as no fighters kept their Rampant Aggression in check" SoundData="Watch hate $1" SoundType="3" CategoryRestrict="False" Category=" Bulwark" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="True" Regex="Intercepting (?&lt;name&gt;\w+)" SoundData="Intercept ${name}" SoundType="3" CategoryRestrict="False" Category=" Bulwark" Timer="False" TimerName="" Tabbed="False" />
@@ -356,7 +356,6 @@
         <Trigger Active="True" Regex="siphons your health as the toxins" SoundData="cure poison" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Val'Zyroth Ness: Puppeteer's Playground [Solo]" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="True" Regex="Silk unspools overhead" SoundData="climb silk" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Val'Zyroth Ness: Puppeteer's Playground [Solo]" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="True" Regex="flying puppet parts|Marionette parts start flying" SoundData="" SoundType="0" CategoryRestrict="False" Category="    Lordos Trigger: Val'Zyroth Ness: Puppeteer's Playground [Solo]" Timer="True" TimerName="LT Tzarveth Cysts" Tabbed="False" />
-        <Trigger Active="True" Regex="Discarded Marionettes hits YOU" SoundData="move cyst" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Val'Zyroth Ness: Puppeteer's Playground [Solo]" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="True" Regex="spins silk, causing difficulty targeting" SoundData="retarget" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Val'Zyroth Ness: Puppeteer's Playground [Heroic]" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="True" Regex="Silk begins to coil around you" SoundData="kill silk" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Val'Zyroth Ness: Puppeteer's Playground [Heroic]" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="True" Regex="Remove only enough to match (?&lt;name&gt;[a-zA-Z]+)" SoundData="knots ${name}, count" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Val'Zyroth Ness: Puppeteer's Playground [Heroic]" Timer="False" TimerName="" Tabbed="False" />
@@ -386,6 +385,7 @@
         <Trigger Active="False" Regex="Shut the water supply" SoundData="shut water" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Khor Boldir: The Brellspring [Solo]" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="False" Regex="loses his concentration, unbinding one of the dwarf engineers" SoundData="click wheel" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Khor Boldir: The Brellspring [Solo]" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="False" Regex="Ssstop that! NOW!" SoundData="wheel done" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Khor Boldir: The Brellspring [Solo]" Timer="False" TimerName="" Tabbed="False" />
+        <Trigger Active="False" Regex="Discarded Marionettes hits YOU" SoundData="move cyst" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Val'Zyroth Ness: Puppeteer's Playground [Solo]" Timer="False" TimerName="" Tabbed="False" />
     </CustomTriggers>
     <SpellTimers>
         <Spell Checked="True" Name="Cure 18" Timer="18" OnlyMasterTicks="False" Restrict="False" Absolute="False" StartWav="" WarningWav="tts Cure now" WarningValue="0" RadialDisplay="True" Modable="True" Tooltip="" FillColor="-16776961" Panel1="True" Panel2="False" RemoveValue="0" Category=" General" RestrictCategory="False" />
