@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Config>
     <CustomTriggers>
-        <Trigger Active="True" Regex="^Test auto load ACT - dieser Trigger loest nie aus$" SoundData="Stand 17.12.2026 00:30" SoundType="0" CategoryRestrict="False" Category="     Test auto load ACT" Timer="False" TimerName="" Tabbed="False" />
+        <Trigger Active="True" Regex="^Test auto load ACT - dieser Trigger loest nie aus$" SoundData="Stand 17.12.2026 00:40" SoundType="0" CategoryRestrict="False" Category="     Test auto load ACT" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="True" Regex="Your attempt at completing ?(?&lt;quest&gt;.+) starts now! ?(?&lt;time&gt;.+) remaining!" SoundData="Quest, $1. $2" SoundType="3" CategoryRestrict="False" Category="   HUNT" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="True" Regex="(?&lt;player&gt;\w+) as no fighters kept their Rampant Aggression in check" SoundData="Watch hate $1" SoundType="3" CategoryRestrict="False" Category=" Bulwark" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="True" Regex="Intercepting (?&lt;name&gt;\w+)" SoundData="Intercept ${name}" SoundType="3" CategoryRestrict="False" Category=" Bulwark" Timer="False" TimerName="" Tabbed="False" />
@@ -311,7 +311,7 @@
         <Trigger Active="True" Regex="colony come crashing through the canopy" SoundData="adds" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Khor Boldir: Harrowed Heights [Solo]" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="True" Regex="perform something heroic to cure yourself of Rend Flesh" SoundData="H O for rend flesh" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Khor Boldir: Harrowed Heights [Solo]" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="True" Regex="sends (?&lt;name&gt;[a-zA-Z]+) to one of its charnel piles" SoundData="${name} ported" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Khor Boldir: Harrowed Heights [Heroic]" Timer="False" TimerName="" Tabbed="False" />
-        <Trigger Active="True" Regex="drones spawn from the nearby anthills|More reaper drones" SoundData="adds" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Khor Boldir: Harrowed Heights [Solo]" Timer="False" TimerName="" Tabbed="False" />
+        <Trigger Active="True" Regex="drones spawn from the nearby anthills" SoundData="adds" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Khor Boldir: Harrowed Heights [Solo]" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="True" Regex="threatens with its [a-zA-Z]+ Bloom" SoundData="dispel bloom" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Khor Boldir: Harrowed Heights [Solo]" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="True" Regex="TAKE COVER! Chironox" SoundData="take cover" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Khor Boldir: Harrowed Heights [Solo]" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="True" Regex="You are doomed, Chironox" SoundData="doomed" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Khor Boldir: Harrowed Heights [Heroic]" Timer="False" TimerName="" Tabbed="False" />
@@ -503,6 +503,7 @@
         <Trigger Active="False" Regex="unstable. You hold it" SoundData="unstable potion" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Khor Boldir: The Brellspring" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="False" Regex="untangles its hatred" SoundData="aggro reset" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Val'Zyroth Ness: Puppeteer's Playground" Timer="False" TimerName="" Tabbed="False" />
         <Trigger Active="False" Regex="A Dark Portent befalls you" SoundData="cure portent" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Khor Boldir: Corrupted Burrow [Solo]" Timer="False" TimerName="" Tabbed="False" />
+        <Trigger Active="False" Regex="drones spawn from the nearby anthills|More reaper drones" SoundData="adds" SoundType="3" CategoryRestrict="False" Category="    Lordos Trigger: Khor Boldir: Harrowed Heights [Solo]" Timer="False" TimerName="" Tabbed="False" />
     </CustomTriggers>
     <SpellTimers>
         <Spell Checked="True" Name="Cure 18" Timer="18" OnlyMasterTicks="False" Restrict="False" Absolute="False" StartWav="" WarningWav="tts Cure now" WarningValue="0" RadialDisplay="True" Modable="True" Tooltip="" FillColor="-16776961" Panel1="True" Panel2="False" RemoveValue="0" Category=" General" RestrictCategory="False" />
